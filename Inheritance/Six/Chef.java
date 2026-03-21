@@ -1,0 +1,19 @@
+package Six;
+
+class Chef extends Person implements Worker {
+
+    String specialty;
+
+    Chef(String name, int id, String specialty) {
+        super(name, id);
+        this.specialty = specialty;
+    }
+
+    @Override
+    public void performDuties() {
+        displayInfo();
+        System.out.println("Role: Chef");
+        System.out.println("Specialty: " + specialty);
+        System.out.println("Duties: Cooking and preparing dishes 👨‍🍳\n");
+    }
+}
